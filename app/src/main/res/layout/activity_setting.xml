@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".SettingActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" * Choose the meaning font size  : "
+        android:textSize="22sp"
+        android:layout_marginTop="30dp"
+        android:padding="20dp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/radio_group"
+        android:layout_width="wrap_content"
+        android:padding="20dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/btn_small"
+            android:textSize="18sp"
+            android:textColor="#8762C8"
+            android:layout_width="wrap_content"
+            android:textStyle="bold"
+            android:layout_height="wrap_content"
+            android:text="Small" />
+
+        <RadioButton
+            android:id="@+id/btn_medium"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#8762C8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medium" />
+
+        <RadioButton
+            android:id="@+id/btn_large"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#8762C8"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Large" />
+    </RadioGroup>
+
+     <View
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="24dp"
+        android:background="?android:attr/listDivider" />
+
+     <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=" * Choose learning direction : "
+        android:padding="20dp"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/radio_group_language"
+        android:padding="20dp"
+         android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp">
+
+    <RadioButton
+        android:id="@+id/btn_en_to_ar"
+        android:layout_width="wrap_content"
+        android:textSize="18sp"
+        android:textColor="#8762C8"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="English to Arabic" />
+
+    <RadioButton
+        android:id="@+id/btn_ar_to_en"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textColor="#8762C8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Arabic to English" />
+</RadioGroup>
+
+    <Button
+        android:id="@+id/btn_save_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="60dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="60dp"
+        android:textStyle="bold"
+        android:backgroundTint="#C6B1E6"
+        android:padding="20dp"
+        android:text="Save and Start"
+        android:textColor="@color/black" />
+
+</LinearLayout>
